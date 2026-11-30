@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" style="color:#FBF5EC"><rect width="300" height="300" rx="66" fill="#0B0710"/><g class="ph-lock" transform="translate(150.00,250) skewX(-6.67) translate(-150.00,-250)">
+<path class="ph-shackle" d="M116.78,122.80 V90.22 A33.22,33.22 0 0 1 183.22,90.22 V122.80" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round"/>
+<rect x="83.00" y="112.80" width="134.00" height="137.20" rx="32.16" fill="currentColor"/>
+<clipPath id="ph-clip-i"><path d="M104.44,181.40 Q150.00,127.80 195.56,181.40 Q150.00,235.00 104.44,181.40 Z"/></clipPath>
+<g class="ph-eye" style="transform-origin:150.00px 181.40px">
+<path d="M104.44,181.40 Q150.00,127.80 195.56,181.40 Q150.00,235.00 104.44,181.40 Z" fill="#FF3B5C"/>
+<g clip-path="url(#ph-clip-i)"><g class="ph-pupil"><circle cx="150.00" cy="181.40" r="21.98" fill="#0B0710"/><circle cx="158.04" cy="173.36" r="5.90" fill="#FBF5EC"/></g></g>
+</g>
+</g></svg>

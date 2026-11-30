@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 30 1506 270" role="img" aria-label="Peek Hole" style="color:#FBF5EC">
+<title>Peek Hole</title>
+<path transform="translate(20.00,260) scale(0.27645,-0.27645)" d="M341 238H244L202 0H5L130 705H423Q534 705 592.0 654.5Q650 604 650 519Q650 498 645 470Q634 406 595.5 353.5Q557 301 492.0 269.5Q427 238 341 238ZM446 470Q448 484 448 490Q448 517 430.5 532.5Q413 548 377 548H299L272 393H350Q433 393 446 470Z" fill="currentColor"/>
+<path transform="translate(201.82,260) scale(0.27645,-0.27645)" d="M299 550 279 433H504L477 284H252L229 156H484L457 0H5L130 705H581L554 550Z" fill="currentColor"/>
+<path transform="translate(359.31,260) scale(0.27645,-0.27645)" d="M299 550 279 433H504L477 284H252L229 156H484L457 0H5L130 705H581L554 550Z" fill="currentColor"/>
+<path transform="translate(516.80,260) scale(0.27645,-0.27645)" d="M452 362 660 0H423L256 310L202 0H5L130 705H326L272 400L545 705H771Z" fill="currentColor"/>
+<path transform="translate(762.40,260) scale(0.27645,-0.27645)" d="M761 705 637 0H440L490 283H252L202 0H5L130 705H326L279 439H518L565 705Z" fill="currentColor"/>
+<g class="ph-lock" transform="translate(1062.44,260) skewX(-6.67) translate(-1062.44,-260)">
+<path class="ph-shackle" d="M1029.46,132.80 V99.98 A32.98,32.98 0 0 1 1095.42,99.98 V132.80" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round"/>
+<rect x="995.80" y="122.80" width="133.28" height="137.20" rx="31.99" fill="currentColor"/>
+<clipPath id="ph-clip-w"><path d="M1017.12,191.40 Q1062.44,138.09 1107.75,191.40 Q1062.44,244.71 1017.12,191.40 Z"/></clipPath>
+<g class="ph-eye" style="transform-origin:1062.44px 191.40px">
+<path d="M1017.12,191.40 Q1062.44,138.09 1107.75,191.40 Q1062.44,244.71 1017.12,191.40 Z" fill="#FF3B5C"/>
+<g clip-path="url(#ph-clip-w)"><g class="ph-pupil"><circle cx="1062.44" cy="191.40" r="21.86" fill="#0B0710"/><circle cx="1070.44" cy="183.40" r="5.86" fill="#FBF5EC"/></g></g>
+</g>
+</g>
+<path transform="translate(1163.08,260) scale(0.27645,-0.27645)" d="M229 149H448L421 0H5L130 705H326Z" fill="currentColor"/>
+<path transform="translate(1304.81,260) scale(0.27645,-0.27645)" d="M299 550 279 433H504L477 284H252L229 156H484L457 0H5L130 705H581L554 550Z" fill="currentColor"/>
+</svg>

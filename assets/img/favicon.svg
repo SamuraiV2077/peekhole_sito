@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" style="color:#FBF5EC"><rect width="300" height="300" rx="66" fill="#0B0710"/><g class="ph-lock" transform="translate(150.00,250) skewX(-6.67) translate(-150.00,-250)">
+<path class="ph-shackle" d="M116.78,122.80 V90.22 A33.22,33.22 0 0 1 183.22,90.22 V122.80" fill="none" stroke="currentColor" stroke-width="22" stroke-linecap="round"/>
+<rect x="83.00" y="112.80" width="134.00" height="137.20" rx="32.16" fill="currentColor"/>
+<circle cx="150.00" cy="162.19" r="22.78" fill="#FF3B5C"/>
+<path d="M140.43,169.03 L132.23,222.56 Q150.00,228.05 167.77,222.56 L159.57,169.03 Z" fill="#FF3B5C"/>
+</g></svg>

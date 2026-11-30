@@ -1,0 +1,17 @@
+[Unit]
+Description=Peek Hole - modulo contatti
+After=network-online.target
+
+[Service]
+EnvironmentFile=/etc/peekhole/contact.env
+ExecStart=/usr/bin/node /var/www/thisispeekhole.com/server/contact-server.mjs
+Restart=on-failure
+User=www-data
+Group=www-data
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
